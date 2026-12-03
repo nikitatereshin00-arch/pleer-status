@@ -1,11 +1,15 @@
 {
   "v": 1,
-  "generated_at": 1796300874,
+  "generated_at": 1796323792,
   "installs": {
+    "78a26678f32f3a6f5bed9b562ef04c9fecd6ba0f426169d4c43f845e5b80ecba": {
+      "status": "ok",
+      "expires_at": 1797533392
+    },
     "f351d207c1d69533daa55a2b2aabee29d820bc1e1bd145bb9ece560c0c14e9c1": {
       "status": "ok",
-      "expires_at": 1797510474
+      "expires_at": 1797533355
     }
   },
-  "sig": "yEhqPI_kLQSsoF6XPgdx0Y3e-Ar3FnJO6FlLH9l5kvfTlm-Ye5er1wljpmotv2CP9GSRcIiZMf_nQoHg217ODQ"
+  "sig": "63ll_ovlz8JuEzWe2whrJOTYzCA-I4iVQLxvuUbVBjNK_ggOiIPXq3Gs1T8A7I80AM-J2t4lTfbMJ_ZWbCUIBA"
 }
